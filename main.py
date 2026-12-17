@@ -93,7 +93,7 @@ def get_job_recommendations(skills_text: str, interests_text: str, academics_tex
 
     # Use the correct Gemini model
     model = genai.GenerativeModel(
-        model_name="gemini-1.5-flash",  # Updated to a valid model name
+        model_name="gemini-2.0-flash",  # Updated to a valid model name
     )
 
     try:
@@ -143,7 +143,7 @@ async def chatbot(query: ChatRequest):
 
 def get_gemini_response(query: str):
     model = genai.GenerativeModel(
-        model_name="gemini-1.5-flash",
+        model_name="gemini-2.0-flash",
     )
     prompt = f"""
     You are a helpful and concise chatbot. Respond in 2-3 short, friendly sentences.
